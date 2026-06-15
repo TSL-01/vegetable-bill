@@ -1,0 +1,24 @@
+{
+  "name": "菜摊账单",
+  "short_name": "菜摊账单",
+  "description": "卖菜商家的账单计算工具，快速录入菜品、自动计算价格",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#E8F4FD",
+  "theme_color": "#4A9BD9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

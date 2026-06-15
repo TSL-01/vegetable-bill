@@ -1,0 +1,8 @@
+{
+  "appId": "com.vegetable.bill",
+  "appName": "菜摊账单",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
